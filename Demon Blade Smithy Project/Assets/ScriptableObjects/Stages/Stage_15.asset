@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40ac1cbc88ea43046ba72b6fc7253b1f, type: 3}
+  m_Name: Stage_15
+  m_EditorClassIdentifier: Assembly-CSharp::StageData
+  stageNumber: 15
+  stageName: Chapter 2 - Stage 15
+  normalMonster: {fileID: 11400000, guid: 0519b17ad71133d4fb6ed31e5b13570c, type: 2}
+  bossMonster: {fileID: 11400000, guid: cac812f5d91ce1445bb6d9277a00f0d4, type: 2}
+  killsRequiredForBoss: 10
