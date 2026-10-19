@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b08f38d2185d1f4cbac097979b68d20, type: 3}
+  m_Name: Stage18_Normal
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterData
+  monsterName: Mob 18
+  maxHP: 8216
+  attackPower: 222
+  attackSpeed: 0
+  dropGold: 865
+  dropOres: 433
+  dropFragments: 0
+  artwork: {fileID: 0}
