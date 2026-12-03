@@ -16,4 +16,4 @@ MonoBehaviour:
   stageName: Chapter 3 - Stage 23
   normalMonster: {fileID: 11400000, guid: c0ff7c669ced35c4dae35709159d8f19, type: 2}
   bossMonster: {fileID: 11400000, guid: 45e87f67546117749a9fc9ad56446620, type: 2}
-  killsRequiredForBoss: 10
+  killsRequiredForBoss: 12

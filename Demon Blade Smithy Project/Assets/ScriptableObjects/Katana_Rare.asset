@@ -12,8 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f58a6286cd471e44886887fee5d2b595, type: 3}
   m_Name: Katana_Rare
   m_EditorClassIdentifier: Assembly-CSharp::KatanaData
-  katanaName: Rare Katana
+  katanaName: "\uD64D\uB828\uB3C4 (Crimson Lotus)"
   rarity: 2
-  baseAttack: 50
-  attackSpeedModifier: 1.2
-  icon: {fileID: 0}
+  unlockChapter: 2
+  minFurnaceLevel: 8
+  baseAttack: 550
+  attackSpeedModifier: 1.15
+  icon: {fileID: 21300000, guid: 0e9ed9efd9b67d14dbd1e92a87eaa0e7, type: 3}

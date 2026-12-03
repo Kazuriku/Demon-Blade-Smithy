@@ -22,9 +22,10 @@ public class ResourceManager : MonoBehaviour
 
     public int Gold
     {
-        get => DataManager.Instance.CurrentData.gold;
+        get => (DataManager.Instance != null && DataManager.Instance.CurrentData != null) ? DataManager.Instance.CurrentData.gold : 0;
         set
         {
+            if (DataManager.Instance == null || DataManager.Instance.CurrentData == null) return;
             DataManager.Instance.CurrentData.gold = value;
             OnResourcesChanged?.Invoke();
         }
@@ -32,9 +33,10 @@ public class ResourceManager : MonoBehaviour
 
     public int Ores
     {
-        get => DataManager.Instance.CurrentData.ores;
+        get => (DataManager.Instance != null && DataManager.Instance.CurrentData != null) ? DataManager.Instance.CurrentData.ores : 0;
         set
         {
+            if (DataManager.Instance == null || DataManager.Instance.CurrentData == null) return;
             DataManager.Instance.CurrentData.ores = value;
             OnResourcesChanged?.Invoke();
         }
@@ -42,9 +44,10 @@ public class ResourceManager : MonoBehaviour
 
     public int Fragments
     {
-        get => DataManager.Instance.CurrentData.fragments;
+        get => (DataManager.Instance != null && DataManager.Instance.CurrentData != null) ? DataManager.Instance.CurrentData.fragments : 0;
         set
         {
+            if (DataManager.Instance == null || DataManager.Instance.CurrentData == null) return;
             DataManager.Instance.CurrentData.fragments = value;
             OnResourcesChanged?.Invoke();
         }
@@ -68,5 +71,10 @@ public class ResourceManager : MonoBehaviour
     public bool HasEnoughGold(int amount)
     {
         return Gold >= amount;
+    }
+
+    public void ConsumeFragments(int amount)
+    {
+        Fragments -= amount;
     }
 }

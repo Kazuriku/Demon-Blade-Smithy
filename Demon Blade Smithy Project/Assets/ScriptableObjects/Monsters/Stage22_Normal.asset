@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6b08f38d2185d1f4cbac097979b68d20, type: 3}
   m_Name: Stage22_Normal
   m_EditorClassIdentifier: Assembly-CSharp::MonsterData
-  monsterName: Mob 22
-  maxHP: 27288
-  attackPower: 542
+  monsterName: "\uC694\uAD34 (Yokai) 22"
+  maxHP: 15380
+  attackPower: 230
   attackSpeed: 0
-  dropGold: 2471
-  dropOres: 1235
+  dropGold: 1374
+  dropOres: 71
   dropFragments: 0
-  artwork: {fileID: 0}
+  artwork: {fileID: -2288539442151870150, guid: 09dd3c84d6c005f4a9763878831b1302, type: 3}

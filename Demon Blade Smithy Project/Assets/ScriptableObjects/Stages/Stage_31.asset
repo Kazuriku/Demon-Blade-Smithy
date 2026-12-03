@@ -16,4 +16,4 @@ MonoBehaviour:
   stageName: Chapter 4 - Stage 31
   normalMonster: {fileID: 11400000, guid: c2a7d3aa9c8844c4dbef5596bb570808, type: 2}
   bossMonster: {fileID: 11400000, guid: a4dd163bb77c1ad45b149be7d5a5d5c9, type: 2}
-  killsRequiredForBoss: 10
+  killsRequiredForBoss: 15

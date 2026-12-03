@@ -16,4 +16,4 @@ MonoBehaviour:
   stageName: Chapter 5 - Stage 45
   normalMonster: {fileID: 11400000, guid: dfbdd46206c75844fad44fc64f581805, type: 2}
   bossMonster: {fileID: 11400000, guid: 01ee014c7045052498badb0095fb12d8, type: 2}
-  killsRequiredForBoss: 10
+  killsRequiredForBoss: 18

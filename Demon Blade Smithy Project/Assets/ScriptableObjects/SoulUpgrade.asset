@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a551f0ed7da82ae4d9f668f28e8f7464, type: 3}
+  m_Name: SoulUpgrade
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeName: "\uC694\uB3C4 \uACF5\uBA85 (Soul Resonance)"
+  maxLevel: 50
+  usesFragments: 1
+  goldCostPerLevel: 0a0000001500000022000000300000003f000000500000006200000075000000890000009e000000b5000000cc000000e5000000ff0000001a01000036010000530100007101000090010000b0010000d1010000f3010000160200003b0200006002000086020000ad020000d5020000fe02000028030000520300007e030000ab030000d903000007040000370400006704000098040000cb040000fe04000032050000670500009d050000d40500000b060000440600007e060000b8060000f30600002f070000
+  valuePerLevel:
+  - 1
+  - 1.3
+  - 1.6
+  - 1.9
+  - 2.2
+  - 2.5
+  - 2.8
+  - 3.1
+  - 3.4
+  - 3.7
+  - 4.1
+  - 4.4
+  - 4.8
+  - 5.1
+  - 5.5
+  - 5.9
+  - 6.3
+  - 6.7
+  - 7.1
+  - 7.5
+  - 7.9
+  - 8.4
+  - 8.8
+  - 9.3
+  - 9.8
+  - 10.3
+  - 10.9
+  - 11.4
+  - 12
+  - 12.6
+  - 13.2
+  - 13.9
+  - 14.5
+  - 15.2
+  - 16
+  - 16.8
+  - 17.6
+  - 18.4
+  - 19.3
+  - 20.2
+  - 21.2
+  - 22.2
+  - 23.3
+  - 24.5
+  - 25.7
+  - 26.9
+  - 28.2
+  - 29.6
+  - 31.1
+  - 32.7
+  - 34.3

@@ -1,0 +1,563 @@
+fileFormatVersion: 2
+guid: e90498a96ac8c6242ab9531a3e8434de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3899415700788915057
+    second: Monster_Sprite_Sheet3_0
+  - first:
+      213: -6560684204279857977
+    second: Monster_Sprite_Sheet3_1
+  - first:
+      213: 1512373975492313228
+    second: Monster_Sprite_Sheet3_2
+  - first:
+      213: -6254722059370431806
+    second: Monster_Sprite_Sheet3_3
+  - first:
+      213: -457831412168592320
+    second: Monster_Sprite_Sheet3_4
+  - first:
+      213: 8330485491081887110
+    second: Monster_Sprite_Sheet3_5
+  - first:
+      213: 7119253417627381535
+    second: Monster_Sprite_Sheet3_6
+  - first:
+      213: -8489002861066720089
+    second: Monster_Sprite_Sheet3_7
+  - first:
+      213: 4637861676678864660
+    second: Monster_Sprite_Sheet3_8
+  - first:
+      213: -2367778298969676825
+    second: Monster_Sprite_Sheet3_9
+  - first:
+      213: -282227125554124854
+    second: Monster_Sprite_Sheet3_10
+  - first:
+      213: -6310672341562008492
+    second: Monster_Sprite_Sheet3_11
+  - first:
+      213: 7017065506069804785
+    second: Monster_Sprite_Sheet3_12
+  - first:
+      213: -7983901033977800091
+    second: Monster_Sprite_Sheet3_13
+  - first:
+      213: 5923045208436741919
+    second: Monster_Sprite_Sheet3_14
+  - first:
+      213: 3332213397767258346
+    second: Monster_Sprite_Sheet3_15
+  - first:
+      213: -4464644984004491285
+    second: Monster_Sprite_Sheet3_16
+  - first:
+      213: 7576016597944183578
+    second: Monster_Sprite_Sheet3_17
+  - first:
+      213: 3866982665786309075
+    second: Monster_Sprite_Sheet3_18
+  - first:
+      213: -2903701828031712451
+    second: Monster_Sprite_Sheet3_19
+  - first:
+      213: -7857922174159777249
+    second: Monster_Sprite_Sheet3_20
+  - first:
+      213: -4738655344967489794
+    second: Monster_Sprite_Sheet3_21
+  - first:
+      213: 4343260155137464309
+    second: Monster_Sprite_Sheet3_22
+  - first:
+      213: -8959322754796356850
+    second: Monster_Sprite_Sheet3_23
+  - first:
+      213: 8338377076123602115
+    second: Monster_Sprite_Sheet3_24
+  - first:
+      213: 8165605198468834686
+    second: Monster_Sprite_Sheet3_25
+  - first:
+      213: -5138413181685383992
+    second: Monster_Sprite_Sheet3_26
+  - first:
+      213: 7103897489903831950
+    second: Monster_Sprite_Sheet3_27
+  - first:
+      213: -8938656535416315057
+    second: Monster_Sprite_Sheet3_28
+  - first:
+      213: -9052106192543203638
+    second: Monster_Sprite_Sheet3_29
+  - first:
+      213: 6675762881862509320
+    second: Monster_Sprite_Sheet3_30
+  - first:
+      213: -2751796107890561611
+    second: Monster_3_OniBoss_0
+  - first:
+      213: -1175360925094877985
+    second: Monster_3_OniBoss_1
+  - first:
+      213: 5949470362294365797
+    second: Monster_3_OniBoss_2
+  - first:
+      213: 4594685808983515632
+    second: Monster_3_OniBoss_3
+  - first:
+      213: 4030882931135297618
+    second: Monster_3_OniBoss_4
+  - first:
+      213: -5515913207367721956
+    second: Monster_3_OniBoss_5
+  - first:
+      213: -1100220239993190483
+    second: Monster_3_OniBoss_6
+  - first:
+      213: -6539967987986177049
+    second: Monster_3_OniBoss_7
+  - first:
+      213: -2554947643901176227
+    second: Monster_3_OniBoss_8
+  - first:
+      213: 7133940199818633383
+    second: Monster_3_OniBoss_9
+  - first:
+      213: 3076547372082068200
+    second: Monster_3_OniBoss_10
+  - first:
+      213: 6284948294788887806
+    second: Monster_3_OniBoss_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 682
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd61eef408afc9d0800000000000000
+      internalID: -2751796107890561611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 682
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd468d8477740bfe0800000000000000
+      internalID: -1175360925094877985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 682
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e254ad5c3c09250800000000000000
+      internalID: 5949470362294365797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 682
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1adfa466a93cf30800000000000000
+      internalID: 4594685808983515632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 341
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25831895ba290f730800000000000000
+      internalID: 4030882931135297618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_5
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 341
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c16f6992a8373b0800000000000000
+      internalID: -5515913207367721956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 341
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7c28c558b3bb0f0800000000000000
+      internalID: -1100220239993190483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_7
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 341
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e368a1e3cd5d35a0800000000000000
+      internalID: -6539967987986177049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d569c8197a00b8cd0800000000000000
+      internalID: -2554947643901176227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0a11380d8d00360800000000000000
+      internalID: 7133940199818633383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eafc9fd88712ba20800000000000000
+      internalID: 3076547372082068200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_3_OniBoss_11
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 384
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4b69ecc2f983750800000000000000
+      internalID: 6284948294788887806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 16d4d732ff6d2d24da833e53ed0b6a4d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":370.0,"y":341.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Monster_3_OniBoss_0: -2751796107890561611
+      Monster_3_OniBoss_1: -1175360925094877985
+      Monster_3_OniBoss_10: 3076547372082068200
+      Monster_3_OniBoss_11: 6284948294788887806
+      Monster_3_OniBoss_2: 5949470362294365797
+      Monster_3_OniBoss_3: 4594685808983515632
+      Monster_3_OniBoss_4: 4030882931135297618
+      Monster_3_OniBoss_5: -5515913207367721956
+      Monster_3_OniBoss_6: -1100220239993190483
+      Monster_3_OniBoss_7: -6539967987986177049
+      Monster_3_OniBoss_8: -2554947643901176227
+      Monster_3_OniBoss_9: 7133940199818633383
+      Monster_Sprite_Sheet3_0: -3899415700788915057
+      Monster_Sprite_Sheet3_1: -6560684204279857977
+      Monster_Sprite_Sheet3_10: -282227125554124854
+      Monster_Sprite_Sheet3_11: -6310672341562008492
+      Monster_Sprite_Sheet3_12: 7017065506069804785
+      Monster_Sprite_Sheet3_2: 1512373975492313228
+      Monster_Sprite_Sheet3_3: -6254722059370431806
+      Monster_Sprite_Sheet3_4: -457831412168592320
+      Monster_Sprite_Sheet3_5: 8330485491081887110
+      Monster_Sprite_Sheet3_6: 7119253417627381535
+      Monster_Sprite_Sheet3_7: -8489002861066720089
+      Monster_Sprite_Sheet3_8: 4637861676678864660
+      Monster_Sprite_Sheet3_9: -2367778298969676825
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

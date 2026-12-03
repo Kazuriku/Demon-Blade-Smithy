@@ -49,9 +49,9 @@ public class EndingBuilderEditor
         textObj.transform.SetParent(creditsObj.transform, false);
         TextMeshProUGUI tmp = textObj.AddComponent<TextMeshProUGUI>();
         tmp.text = "DEMON BLADE SMITHY\n\n\n\n" +
-                   "Director\nYOUR NAME HERE\n\n\n\n" +
-                   "Programming\nAntigravity AI\n\n\n\n" +
-                   "Art & Design\nPlaceholder Assets\n\n\n\n" +
+                   "Director\nNaimoru\n\n\n\n" +
+                   "Development & AI Tools\nGemini\nChatGPT\n\n\n\n" +
+                   "Music & Sound\nComposed by Momiziba\n(Free BGM / Momizizm Music)\nLicensed under CC BY 4.0\n\n\n\n" +
                    "Special Thanks\nTo You, for playing!\n\n\n\n" +
                    "THE END";
         tmp.color = Color.white;

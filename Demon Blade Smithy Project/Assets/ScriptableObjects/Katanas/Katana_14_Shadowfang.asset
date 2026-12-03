@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f58a6286cd471e44886887fee5d2b595, type: 3}
+  m_Name: Katana_14_Shadowfang
+  m_EditorClassIdentifier: Assembly-CSharp::KatanaData
+  katanaName: "\uC601\uC544 \uC2DC\uB77C\uC0AC\uC57C (Shadowfang)"
+  rarity: 3
+  unlockChapter: 3
+  minFurnaceLevel: 19
+  baseAttack: 6200
+  attackSpeedModifier: 1.38
+  icon: {fileID: 21300000, guid: 19a638f6e0f9116498a45c456174f701, type: 3}

@@ -16,4 +16,4 @@ MonoBehaviour:
   stageName: Chapter 3 - Stage 27
   normalMonster: {fileID: 11400000, guid: 8b45ff3d7dac06145bf60f726fb23402, type: 2}
   bossMonster: {fileID: 11400000, guid: af45b4a5ae88e474c9ef4dcfb13d8c8e, type: 2}
-  killsRequiredForBoss: 10
+  killsRequiredForBoss: 12

@@ -5,6 +5,7 @@ public class UpgradeData : ScriptableObject
 {
     public string upgradeName;
     public int maxLevel;
+    public bool usesFragments = false;
     public int[] goldCostPerLevel;
-    public float[] valuePerLevel; // e.g. % increase in crafting speed or legendary chance
+    public float[] valuePerLevel;
 }
