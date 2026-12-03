@@ -16,4 +16,4 @@ MonoBehaviour:
   stageName: Chapter 1 - Stage 2
   normalMonster: {fileID: 11400000, guid: e5c8f3718506ab64eb0c6e451455624a, type: 2}
   bossMonster: {fileID: 11400000, guid: 82f6f40e9c494974f9d9bdb58af730af, type: 2}
-  killsRequiredForBoss: 10
+  killsRequiredForBoss: 8

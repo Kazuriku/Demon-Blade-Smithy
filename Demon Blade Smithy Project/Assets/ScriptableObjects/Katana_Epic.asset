@@ -12,8 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f58a6286cd471e44886887fee5d2b595, type: 3}
   m_Name: Katana_Epic
   m_EditorClassIdentifier: Assembly-CSharp::KatanaData
-  katanaName: Epic Katana
+  katanaName: "\uD608\uC6D4\uB9C8\uB3C4 (Bloodmoon Blade)"
   rarity: 3
-  baseAttack: 150
-  attackSpeedModifier: 1.5
-  icon: {fileID: 0}
+  unlockChapter: 3
+  minFurnaceLevel: 16
+  baseAttack: 3800
+  attackSpeedModifier: 1.28
+  icon: {fileID: 21300000, guid: 19a638f6e0f9116498a45c456174f701, type: 3}

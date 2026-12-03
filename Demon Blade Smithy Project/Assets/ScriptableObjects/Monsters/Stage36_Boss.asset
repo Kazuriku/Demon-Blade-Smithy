@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6b08f38d2185d1f4cbac097979b68d20, type: 3}
   m_Name: Stage36_Boss
   m_EditorClassIdentifier: Assembly-CSharp::MonsterData
-  monsterName: BOSS 36
-  maxHP: 9112178
-  attackPower: 36978
+  monsterName: "\uBCF4\uC2A4 \uC694\uAD34 (BOSS) 36"
+  maxHP: 2345857
+  attackPower: 7088
   attackSpeed: 0
-  dropGold: 972785
-  dropOres: 486392
-  dropFragments: 0
-  artwork: {fileID: 0}
+  dropGold: 223327
+  dropOres: 565
+  dropFragments: 95
+  artwork: {fileID: 2937069654519033737, guid: 9b250aca60effe94a8368f371d244b96, type: 3}

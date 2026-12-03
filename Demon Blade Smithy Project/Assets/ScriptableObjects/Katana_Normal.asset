@@ -12,8 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f58a6286cd471e44886887fee5d2b595, type: 3}
   m_Name: Katana_Normal
   m_EditorClassIdentifier: Assembly-CSharp::KatanaData
-  katanaName: Normal Katana
+  katanaName: "\uC218\uB828\uC6A9 \uBAA9\uB3C4 (Training Bokken)"
   rarity: 0
-  baseAttack: 5
+  unlockChapter: 1
+  minFurnaceLevel: 0
+  baseAttack: 10
   attackSpeedModifier: 1
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: f42cc5e346eb2a04f999d4ec04a3423e, type: 3}

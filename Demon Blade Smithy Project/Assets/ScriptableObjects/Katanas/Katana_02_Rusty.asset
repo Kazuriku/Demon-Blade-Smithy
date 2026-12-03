@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f58a6286cd471e44886887fee5d2b595, type: 3}
+  m_Name: Katana_02_Rusty
+  m_EditorClassIdentifier: Assembly-CSharp::KatanaData
+  katanaName: "\uB179\uC2A8 \uCCA0\uAC80 (Rusty Katana)"
+  rarity: 0
+  unlockChapter: 1
+  minFurnaceLevel: 1
+  baseAttack: 18
+  attackSpeedModifier: 1.02
+  icon: {fileID: 21300000, guid: f42cc5e346eb2a04f999d4ec04a3423e, type: 3}

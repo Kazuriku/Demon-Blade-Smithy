@@ -5,6 +5,8 @@ public class KatanaData : ScriptableObject
 {
     public string katanaName;
     public Rarity rarity;
+    public int unlockChapter = 1;
+    public int minFurnaceLevel = 0;
     public float baseAttack;
     public float attackSpeedModifier;
     
@@ -18,5 +20,7 @@ public enum Rarity
     Advanced,
     Rare,
     Epic,
-    Legendary
+    Legendary,
+    Mythic,
+    Yodo
 }

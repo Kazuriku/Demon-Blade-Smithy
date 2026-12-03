@@ -1,0 +1,817 @@
+fileFormatVersion: 2
+guid: a7d6ec651c548064bab9cc43e3866838
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4237579267575805828
+    second: Monster_Sprite_Sheet7_0
+  - first:
+      213: -2473141137350085477
+    second: Monster_Sprite_Sheet7_1
+  - first:
+      213: -2076665810037397909
+    second: Monster_Sprite_Sheet7_2
+  - first:
+      213: -8532280270078943204
+    second: Monster_Sprite_Sheet7_3
+  - first:
+      213: 3465293457985615508
+    second: Monster_Sprite_Sheet7_4
+  - first:
+      213: 3683470474354391016
+    second: Monster_Sprite_Sheet7_5
+  - first:
+      213: -5936846193856749647
+    second: Monster_Sprite_Sheet7_6
+  - first:
+      213: 3633014510806684125
+    second: Monster_Sprite_Sheet7_7
+  - first:
+      213: -7199755254600365810
+    second: Monster_Sprite_Sheet7_8
+  - first:
+      213: 7368962922725478279
+    second: Monster_Sprite_Sheet7_9
+  - first:
+      213: 8256146773428988276
+    second: Monster_Sprite_Sheet7_10
+  - first:
+      213: -7485186311932320176
+    second: Monster_Sprite_Sheet7_11
+  - first:
+      213: -3078836433587690489
+    second: Monster_Sprite_Sheet7_12
+  - first:
+      213: -3330185641755104268
+    second: Monster_Sprite_Sheet7_13
+  - first:
+      213: 1531999410401012351
+    second: Monster_Sprite_Sheet7_14
+  - first:
+      213: -5100937354056084590
+    second: Monster_Sprite_Sheet7_15
+  - first:
+      213: -5413409041066247243
+    second: Monster_Sprite_Sheet7_16
+  - first:
+      213: 253409560143169270
+    second: Monster_Sprite_Sheet7_17
+  - first:
+      213: 1838045931036971352
+    second: Monster_Sprite_Sheet7_18
+  - first:
+      213: 3466385377761504838
+    second: Monster_Sprite_Sheet7_19
+  - first:
+      213: 641585389577043143
+    second: Monster_Sprite_Sheet7_20
+  - first:
+      213: -1552737358292158911
+    second: Monster_Sprite_Sheet7_21
+  - first:
+      213: -1218931533657196921
+    second: Monster_Sprite_Sheet7_22
+  - first:
+      213: -1893213133549262440
+    second: Monster_Sprite_Sheet7_23
+  - first:
+      213: -4863339469204600538
+    second: Monster_Sprite_Sheet7_24
+  - first:
+      213: 7842763794847791824
+    second: Monster_Sprite_Sheet7_25
+  - first:
+      213: -530127467443416961
+    second: Monster_Sprite_Sheet7_26
+  - first:
+      213: 3645956528156713293
+    second: Monster_Sprite_Sheet7_27
+  - first:
+      213: 72032664122768011
+    second: Monster_Sprite_Sheet7_28
+  - first:
+      213: 3951336608341840361
+    second: Monster_Sprite_Sheet7_29
+  - first:
+      213: -121967140805579025
+    second: Monster_Sprite_Sheet7_30
+  - first:
+      213: 5796155667760887394
+    second: Monster_Sprite_Sheet7_31
+  - first:
+      213: -3053560429664793577
+    second: Monster_Sprite_Sheet7_32
+  - first:
+      213: 576176613389586466
+    second: Monster_Sprite_Sheet7_33
+  - first:
+      213: 7121751104942881979
+    second: Monster_Sprite_Sheet7_34
+  - first:
+      213: -4975776227454231340
+    second: Monster_Sprite_Sheet7_35
+  - first:
+      213: -14284163024274888
+    second: Monster_Sprite_Sheet7_36
+  - first:
+      213: 3216940838596745336
+    second: Monster_Sprite_Sheet7_37
+  - first:
+      213: -7019763169959158796
+    second: Monster_Sprite_Sheet7_38
+  - first:
+      213: -5470124185087431908
+    second: Monster_Sprite_Sheet7_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_0
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 749
+        width: 189
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7885989b181135c0800000000000000
+      internalID: -4237579267575805828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_1
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 751
+        width: 193
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94b7d42d33adadd0800000000000000
+      internalID: -2473141137350085477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_2
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 743
+        width: 194
+        height: 259
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66a58bc2733e23e0800000000000000
+      internalID: -2076665810037397909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_3
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 743
+        width: 186
+        height: 259
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10eed1ec40479980800000000000000
+      internalID: -8532280270078943204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_4
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 746
+        width: 215
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496b7b54a02371030800000000000000
+      internalID: 3465293457985615508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_5
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 749
+        width: 269
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7788c61e05e1330800000000000000
+      internalID: 3683470474354391016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_6
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 523
+        width: 223
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfd90967d51c9da0800000000000000
+      internalID: -5936846193856749647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_7
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 512
+        width: 199
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1d874f27f0b6230800000000000000
+      internalID: 3633014510806684125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_8
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 527
+        width: 233
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e090bcbedb4551c90800000000000000
+      internalID: -7199755254600365810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_9
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 520
+        width: 242
+        height: 211
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f831c5cb0d34660800000000000000
+      internalID: 7368962922725478279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_10
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 513
+        width: 253
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479e8bb5fb9b39270800000000000000
+      internalID: 8256146773428988276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_11
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 502
+        width: 256
+        height: 228
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05668af15b64f1890800000000000000
+      internalID: -7485186311932320176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_12
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 268
+        width: 208
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704a9767396c545d0800000000000000
+      internalID: -3078836433587690489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_13
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 268
+        width: 203
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fba41b8dcdc8c1d0800000000000000
+      internalID: -3330185641755104268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_14
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 274
+        width: 230
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a6f0dc851c24510800000000000000
+      internalID: 1531999410401012351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_15
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 274
+        width: 240
+        height: 228
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29357fd9084d539b0800000000000000
+      internalID: -5100937354056084590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_16
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 259
+        width: 185
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbbb5b9825bfd4b0800000000000000
+      internalID: -5413409041066247243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_17
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 267
+        width: 224
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6850ff6aa448300800000000000000
+      internalID: 253409560143169270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_18
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 36
+        width: 208
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8519f40390d028910800000000000000
+      internalID: 1838045931036971352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_19
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 43
+        width: 220
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e2518a2231b1030800000000000000
+      internalID: 3466385377761504838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_20
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 40
+        width: 233
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ccf1d6338e57e800800000000000000
+      internalID: 641585389577043143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_21
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 28
+        width: 251
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14674817991937ae0800000000000000
+      internalID: -1552737358292158911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_22
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 34
+        width: 205
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78637d27a3c751fe0800000000000000
+      internalID: -1218931533657196921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet7_23
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 27
+        width: 224
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89921ba8fa4f9b5e0800000000000000
+      internalID: -1893213133549262440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f5762b2b9a3f3394f970a2bfdf33047f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":4.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Monster_Sprite_Sheet7_0: -4237579267575805828
+      Monster_Sprite_Sheet7_1: -2473141137350085477
+      Monster_Sprite_Sheet7_10: 8256146773428988276
+      Monster_Sprite_Sheet7_11: -7485186311932320176
+      Monster_Sprite_Sheet7_12: -3078836433587690489
+      Monster_Sprite_Sheet7_13: -3330185641755104268
+      Monster_Sprite_Sheet7_14: 1531999410401012351
+      Monster_Sprite_Sheet7_15: -5100937354056084590
+      Monster_Sprite_Sheet7_16: -5413409041066247243
+      Monster_Sprite_Sheet7_17: 253409560143169270
+      Monster_Sprite_Sheet7_18: 1838045931036971352
+      Monster_Sprite_Sheet7_19: 3466385377761504838
+      Monster_Sprite_Sheet7_2: -2076665810037397909
+      Monster_Sprite_Sheet7_20: 641585389577043143
+      Monster_Sprite_Sheet7_21: -1552737358292158911
+      Monster_Sprite_Sheet7_22: -1218931533657196921
+      Monster_Sprite_Sheet7_23: -1893213133549262440
+      Monster_Sprite_Sheet7_3: -8532280270078943204
+      Monster_Sprite_Sheet7_4: 3465293457985615508
+      Monster_Sprite_Sheet7_5: 3683470474354391016
+      Monster_Sprite_Sheet7_6: -5936846193856749647
+      Monster_Sprite_Sheet7_7: 3633014510806684125
+      Monster_Sprite_Sheet7_8: -7199755254600365810
+      Monster_Sprite_Sheet7_9: 7368962922725478279
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

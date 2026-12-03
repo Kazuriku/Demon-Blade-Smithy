@@ -136,6 +136,11 @@ public class EffectManager : MonoBehaviour
         target.localPosition = initialPos;
     }
 
+    public GameObject highTierBannerObj;
+    public TextMeshProUGUI highTierTitleText;
+    public TextMeshProUGUI highTierDescText;
+    private Coroutine highTierBannerCoroutine;
+
     public void TriggerHitFlash(Image targetImage)
     {
         if (targetImage != null)
@@ -153,6 +158,134 @@ public class EffectManager : MonoBehaviour
         {
             img.color = original;
         }
+    }
+
+    public void ShowHighTierKatanaBanner(KatanaData katana)
+    {
+        if (katana == null) return;
+
+        if (highTierBannerObj == null)
+        {
+            GameObject mainCanvas = GameObject.Find("MainGameCanvas");
+            if (mainCanvas != null)
+            {
+                Transform bannerTrans = mainCanvas.transform.Find("HighTierBanner");
+                if (bannerTrans != null)
+                {
+                    highTierBannerObj = bannerTrans.gameObject;
+                    highTierTitleText = bannerTrans.Find("TitleText")?.GetComponent<TextMeshProUGUI>();
+                    highTierDescText = bannerTrans.Find("DescText")?.GetComponent<TextMeshProUGUI>();
+                }
+            }
+        }
+
+        string title;
+        Color titleColor;
+        switch (katana.rarity)
+        {
+            case Rarity.Yodo:
+                title = "★★★ 요도(YODO) 각성!! ★★★";
+                titleColor = new Color(1f, 0.85f, 0.15f, 1f);
+                break;
+            case Rarity.Mythic:
+                title = "★★ 신화(MYTHIC) 신검 강림! ★★";
+                titleColor = new Color(1f, 0.25f, 0.45f, 1f);
+                break;
+            default:
+                title = "★ 전설(LEGENDARY) 명검 탄생! ★";
+                titleColor = new Color(1f, 0.62f, 0.20f, 1f);
+                break;
+        }
+
+        string desc = $"{katana.katanaName}  (ATK {katana.baseAttack:N0} / SPD {katana.attackSpeedModifier:F2}x)";
+
+        TriggerScreenShake(10f, 0.25f);
+
+        if (highTierBannerObj != null)
+        {
+            if (highTierTitleText != null)
+            {
+                highTierTitleText.text = title;
+                highTierTitleText.color = titleColor;
+            }
+            if (highTierDescText != null)
+            {
+                highTierDescText.text = desc;
+            }
+
+            if (highTierBannerCoroutine != null) StopCoroutine(highTierBannerCoroutine);
+            highTierBannerCoroutine = StartCoroutine(AnimateHighTierBannerRoutine());
+        }
+        else
+        {
+            ShowToastMessage($"{title}\n{desc}", titleColor);
+        }
+    }
+
+    private IEnumerator AnimateHighTierBannerRoutine()
+    {
+        highTierBannerObj.SetActive(true);
+        RectTransform rect = highTierBannerObj.GetComponent<RectTransform>();
+        CanvasGroup cg = highTierBannerObj.GetComponent<CanvasGroup>();
+        if (cg == null) cg = highTierBannerObj.AddComponent<CanvasGroup>();
+
+        cg.alpha = 1f;
+        float popDuration = 0.22f;
+        float elapsed = 0f;
+        while (elapsed < popDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t = elapsed / popDuration;
+            float scale = t < 0.7f
+                ? Mathf.Lerp(0.55f, 1.08f, t / 0.7f)
+                : Mathf.Lerp(1.08f, 1.0f, (t - 0.7f) / 0.3f);
+            rect.localScale = new Vector3(scale, scale, 1f);
+            yield return null;
+        }
+        rect.localScale = Vector3.one;
+
+        yield return new WaitForSeconds(2.0f);
+
+        float fadeDuration = 0.45f;
+        elapsed = 0f;
+        while (elapsed < fadeDuration)
+        {
+            elapsed += Time.deltaTime;
+            cg.alpha = 1f - (elapsed / fadeDuration);
+            yield return null;
+        }
+
+        cg.alpha = 1f;
+        highTierBannerObj.SetActive(false);
+    }
+
+    public void ShowToastMessage(string message, Color textColor)
+    {
+        GameObject mainCanvas = GameObject.Find("MainGameCanvas");
+        Transform parentTrans = mainCanvas != null ? mainCanvas.transform.Find("MainView") : combatViewTransform;
+        if (parentTrans == null) return;
+
+        GameObject toastObj = new GameObject("ToastNotification", typeof(RectTransform));
+        toastObj.transform.SetParent(parentTrans, false);
+        RectTransform rect = toastObj.GetComponent<RectTransform>();
+        rect.anchorMin = new Vector2(0.1f, 0.45f);
+        rect.anchorMax = new Vector2(0.9f, 0.60f);
+        rect.offsetMin = Vector2.zero;
+        rect.offsetMax = Vector2.zero;
+
+        TextMeshProUGUI tmp = toastObj.AddComponent<TextMeshProUGUI>();
+        if (highTierTitleText != null && highTierTitleText.font != null)
+        {
+            tmp.font = highTierTitleText.font;
+        }
+        tmp.text = message;
+        tmp.color = textColor;
+        tmp.fontSize = 30;
+        tmp.fontStyle = FontStyles.Bold;
+        tmp.alignment = TextAlignmentOptions.Center;
+        tmp.raycastTarget = false;
+
+        StartCoroutine(AnimateDamageText(toastObj, tmp, rect));
     }
 }
 

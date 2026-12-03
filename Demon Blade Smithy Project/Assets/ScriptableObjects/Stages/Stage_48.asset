@@ -16,4 +16,4 @@ MonoBehaviour:
   stageName: Chapter 5 - Stage 48
   normalMonster: {fileID: 11400000, guid: fb15bfd49cfb68c4d9dfd2a0ae1eb71f, type: 2}
   bossMonster: {fileID: 11400000, guid: 6a9e0f15d2c86ed4e8a112ce4eaa601e, type: 2}
-  killsRequiredForBoss: 10
+  killsRequiredForBoss: 18

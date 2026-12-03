@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f58a6286cd471e44886887fee5d2b595, type: 3}
+  m_Name: Katana_06_Windcutter
+  m_EditorClassIdentifier: Assembly-CSharp::KatanaData
+  katanaName: "\uC9C8\uD48D\uC758 \uC640\uD0A4\uC790\uC2DC (Windcutter)"
+  rarity: 1
+  unlockChapter: 1
+  minFurnaceLevel: 5
+  baseAttack: 130
+  attackSpeedModifier: 1.18
+  icon: {fileID: 21300000, guid: 597ada472b531de4c8555d842846157e, type: 3}

@@ -16,4 +16,4 @@ MonoBehaviour:
   stageName: Chapter 5 - Stage 43
   normalMonster: {fileID: 11400000, guid: 69cb1ad5d0af8b44b8d39b1542ee8eb0, type: 2}
   bossMonster: {fileID: 11400000, guid: b4ae12f9c0eb6b04d9ee8ac4550e8592, type: 2}
-  killsRequiredForBoss: 10
+  killsRequiredForBoss: 18

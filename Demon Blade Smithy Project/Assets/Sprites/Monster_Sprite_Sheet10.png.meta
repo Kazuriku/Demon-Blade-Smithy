@@ -1,0 +1,479 @@
+fileFormatVersion: 2
+guid: c9cef0f3717832545883fa6ebc6f29aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5259496427314190457
+    second: Monster_Sprite_Sheet10_0
+  - first:
+      213: 3573003663889056008
+    second: Monster_Sprite_Sheet10_1
+  - first:
+      213: 1334785495529278394
+    second: Monster_Sprite_Sheet10_2
+  - first:
+      213: -1103979413173441010
+    second: Monster_Sprite_Sheet10_3
+  - first:
+      213: -8879762460940710295
+    second: Monster_Sprite_Sheet10_4
+  - first:
+      213: 3785536943249362896
+    second: Monster_Sprite_Sheet10_5
+  - first:
+      213: -6547269002273755349
+    second: Monster_Sprite_Sheet10_6
+  - first:
+      213: -6591453330656058545
+    second: Monster_Sprite_Sheet10_7
+  - first:
+      213: 7912921578354816113
+    second: Monster_Sprite_Sheet10_8
+  - first:
+      213: 8643931672071510083
+    second: Monster_Sprite_Sheet10_9
+  - first:
+      213: 5056142139509932420
+    second: Monster_Sprite_Sheet10_10
+  - first:
+      213: -7944978057939949471
+    second: Monster_Sprite_Sheet10_11
+  - first:
+      213: -420696096319150747
+    second: Monster_Sprite_Sheet10_12
+  - first:
+      213: -4817665313594193818
+    second: Monster_Sprite_Sheet10_13
+  - first:
+      213: -2274942617894886040
+    second: Monster_Sprite_Sheet10_14
+  - first:
+      213: 623896646617922993
+    second: Monster_Sprite_Sheet10_15
+  - first:
+      213: -2096497625163992592
+    second: Monster_Sprite_Sheet10_16
+  - first:
+      213: -3522284028530344011
+    second: Monster_Sprite_Sheet10_17
+  - first:
+      213: 4303399442813046016
+    second: Monster_Sprite_Sheet10_18
+  - first:
+      213: 6265135169601761873
+    second: Monster_Sprite_Sheet10_19
+  - first:
+      213: 7136979169575812166
+    second: Monster_Sprite_Sheet10_20
+  - first:
+      213: -6235890085367791345
+    second: Monster_Sprite_Sheet10_21
+  - first:
+      213: -8539697118374276884
+    second: Monster_Sprite_Sheet10_22
+  - first:
+      213: 4110519572819486704
+    second: Monster_Sprite_Sheet10_23
+  - first:
+      213: -8663817839978491308
+    second: Monster_Sprite_Sheet10_24
+  - first:
+      213: 5377633700888065460
+    second: Monster_Sprite_Sheet10_25
+  - first:
+      213: -5502441916203085015
+    second: Monster_Sprite_Sheet10_26
+  - first:
+      213: 5716647579955034520
+    second: Monster_Sprite_Sheet10_27
+  - first:
+      213: -8389409721915261349
+    second: Monster_Sprite_Sheet10_28
+  - first:
+      213: -4205893093545225241
+    second: Monster_Sprite_Sheet10_29
+  - first:
+      213: -4359963111177647860
+    second: Monster_Sprite_Sheet10_30
+  - first:
+      213: 4674590004103332773
+    second: Monster_Sprite_Sheet10_31
+  - first:
+      213: 8193883794848107041
+    second: Monster_Sprite_Sheet10_32
+  - first:
+      213: 2575390731772873875
+    second: Monster_Sprite_Sheet10_33
+  - first:
+      213: 6296394810575266859
+    second: Monster_Sprite_Sheet10_34
+  - first:
+      213: 5826171803669671950
+    second: Monster_Sprite_Sheet10_35
+  - first:
+      213: -4113661335663049215
+    second: Monster_Sprite_Sheet10_36
+  - first:
+      213: 3044314472290319276
+    second: Monster_Sprite_Sheet10_37
+  - first:
+      213: -1110018665789856926
+    second: Monster_Sprite_Sheet10_38
+  - first:
+      213: -532291915842788177
+    second: Monster_Sprite_Sheet10_39
+  - first:
+      213: -3190430905313800675
+    second: Monster_Sprite_Sheet10_40
+  - first:
+      213: 4805449692415369243
+    second: Monster_Sprite_Sheet10_41
+  - first:
+      213: -5542272046185091782
+    second: Monster_Sprite_Sheet10_42
+  - first:
+      213: -4122591557776138317
+    second: Monster_Sprite_Sheet10_43
+  - first:
+      213: -8113677795158347103
+    second: Monster_Sprite_Sheet10_44
+  - first:
+      213: 3884113656869516526
+    second: Monster_Sprite_Sheet10_45
+  - first:
+      213: 1840188451116395259
+    second: Monster_Sprite_Sheet10_46
+  - first:
+      213: 7441316399932211099
+    second: Monster_Sprite_Sheet10_47
+  - first:
+      213: 6576291016452831555
+    second: Monster_Sprite_Sheet10_48
+  - first:
+      213: 4506198017258635559
+    second: Monster_Sprite_Sheet10_49
+  - first:
+      213: -1094286020133505718
+    second: Monster_Sprite_Sheet10_50
+  - first:
+      213: -588928153510745237
+    second: Monster_Sprite_Sheet10_51
+  - first:
+      213: 5966239091899012671
+    second: Monster_Sprite_Sheet10_52
+  - first:
+      213: -5217300069031733944
+    second: Monster_Sprite_Sheet10_53
+  - first:
+      213: -4916779445613537792
+    second: Monster_Sprite_Sheet10_54
+  - first:
+      213: -7480408366448864185
+    second: Monster_Sprite_Sheet10_55
+  - first:
+      213: 7235264221779637376
+    second: Monster_Sprite_Sheet10_56
+  - first:
+      213: -4121759009090862635
+    second: Monster_Sprite_Sheet10_57
+  - first:
+      213: -3600566214231693903
+    second: Monster_Sprite_Sheet10_58
+  - first:
+      213: -125411840981438081
+    second: Monster_Sprite_Sheet10_59
+  - first:
+      213: -8018881446759544994
+    second: Monster_Sprite_Sheet10_60
+  - first:
+      213: 2900564555710257741
+    second: Monster_Sprite_Sheet10_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet10_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 872
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cd015bb115f07844b9f5d557bdb52ad
+      internalID: 5259496427314190457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet10_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 872
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3577a48494d08aa4aa4a52d5ee40216e
+      internalID: 3573003663889056008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet10_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 872
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b31d5455b03aab845bb3d497a8a6f657
+      internalID: 1334785495529278394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Monster_Sprite_Sheet10_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 872
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35580ba2af67a4648bdb41f6a7c863c8
+      internalID: -1103979413173441010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e15a196e6c8b71648916f37173073026
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Monster_Sprite_Sheet10_0: 5259496427314190457
+      Monster_Sprite_Sheet10_1: 3573003663889056008
+      Monster_Sprite_Sheet10_10: 5056142139509932420
+      Monster_Sprite_Sheet10_11: -7944978057939949471
+      Monster_Sprite_Sheet10_12: -420696096319150747
+      Monster_Sprite_Sheet10_13: -4817665313594193818
+      Monster_Sprite_Sheet10_14: -2274942617894886040
+      Monster_Sprite_Sheet10_15: 623896646617922993
+      Monster_Sprite_Sheet10_16: -2096497625163992592
+      Monster_Sprite_Sheet10_17: -3522284028530344011
+      Monster_Sprite_Sheet10_18: 4303399442813046016
+      Monster_Sprite_Sheet10_19: 6265135169601761873
+      Monster_Sprite_Sheet10_2: 1334785495529278394
+      Monster_Sprite_Sheet10_20: 7136979169575812166
+      Monster_Sprite_Sheet10_21: -6235890085367791345
+      Monster_Sprite_Sheet10_22: -8539697118374276884
+      Monster_Sprite_Sheet10_23: 4110519572819486704
+      Monster_Sprite_Sheet10_24: -8663817839978491308
+      Monster_Sprite_Sheet10_25: 5377633700888065460
+      Monster_Sprite_Sheet10_26: -5502441916203085015
+      Monster_Sprite_Sheet10_27: 5716647579955034520
+      Monster_Sprite_Sheet10_28: -8389409721915261349
+      Monster_Sprite_Sheet10_29: -4205893093545225241
+      Monster_Sprite_Sheet10_3: -1103979413173441010
+      Monster_Sprite_Sheet10_30: -4359963111177647860
+      Monster_Sprite_Sheet10_31: 4674590004103332773
+      Monster_Sprite_Sheet10_32: 8193883794848107041
+      Monster_Sprite_Sheet10_33: 2575390731772873875
+      Monster_Sprite_Sheet10_34: 6296394810575266859
+      Monster_Sprite_Sheet10_35: 5826171803669671950
+      Monster_Sprite_Sheet10_36: -4113661335663049215
+      Monster_Sprite_Sheet10_37: 3044314472290319276
+      Monster_Sprite_Sheet10_38: -1110018665789856926
+      Monster_Sprite_Sheet10_39: -532291915842788177
+      Monster_Sprite_Sheet10_4: -8879762460940710295
+      Monster_Sprite_Sheet10_40: -3190430905313800675
+      Monster_Sprite_Sheet10_41: 4805449692415369243
+      Monster_Sprite_Sheet10_42: -5542272046185091782
+      Monster_Sprite_Sheet10_43: -4122591557776138317
+      Monster_Sprite_Sheet10_44: -8113677795158347103
+      Monster_Sprite_Sheet10_45: 3884113656869516526
+      Monster_Sprite_Sheet10_46: 1840188451116395259
+      Monster_Sprite_Sheet10_47: 7441316399932211099
+      Monster_Sprite_Sheet10_48: 6576291016452831555
+      Monster_Sprite_Sheet10_49: 4506198017258635559
+      Monster_Sprite_Sheet10_5: 3785536943249362896
+      Monster_Sprite_Sheet10_50: -1094286020133505718
+      Monster_Sprite_Sheet10_51: -588928153510745237
+      Monster_Sprite_Sheet10_52: 5966239091899012671
+      Monster_Sprite_Sheet10_53: -5217300069031733944
+      Monster_Sprite_Sheet10_54: -4916779445613537792
+      Monster_Sprite_Sheet10_55: -7480408366448864185
+      Monster_Sprite_Sheet10_56: 7235264221779637376
+      Monster_Sprite_Sheet10_57: -4121759009090862635
+      Monster_Sprite_Sheet10_58: -3600566214231693903
+      Monster_Sprite_Sheet10_59: -125411840981438081
+      Monster_Sprite_Sheet10_6: -6547269002273755349
+      Monster_Sprite_Sheet10_60: -8018881446759544994
+      Monster_Sprite_Sheet10_61: 2900564555710257741
+      Monster_Sprite_Sheet10_7: -6591453330656058545
+      Monster_Sprite_Sheet10_8: 7912921578354816113
+      Monster_Sprite_Sheet10_9: 8643931672071510083
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
