@@ -44,7 +44,7 @@ public class CraftingManager : MonoBehaviour
     {
         int furnaceLvl = UpgradeManager.Instance != null ? UpgradeManager.Instance.FurnaceLevel : 0;
         if (furnaceLvl <= 0) return 0;
-        return Mathf.RoundToInt(15f * Mathf.Pow(1.22f, furnaceLvl - 1));
+        return Mathf.RoundToInt(5f * Mathf.Pow(1.12f, furnaceLvl - 1));
     }
 
     public bool CanCraft()

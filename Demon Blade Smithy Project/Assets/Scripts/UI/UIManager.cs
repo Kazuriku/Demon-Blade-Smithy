@@ -139,7 +139,8 @@ public class UIManager : MonoBehaviour
                 forge10ButtonText = f10Trans.GetComponentInChildren<TextMeshProUGUI>(true);
                 if (forge10Button != null)
                 {
-                    forge10Button.onClick.RemoveAllListeners();
+                    // Replace onClick completely so any persistent Inspector listener copied from ForgeButton is stripped
+                    forge10Button.onClick = new Button.ButtonClickedEvent();
                     forge10Button.onClick.AddListener(OnClickForge10Button);
                 }
             }
@@ -518,18 +519,19 @@ public class UIManager : MonoBehaviour
     }
 
     private float lastForgeTime = 0f;
+    private float lastForge10Time = 0f;
     public void OnClickForgeButton()
     {
-        if (Time.time - lastForgeTime < 0.05f) return; // Prevent double trigger
-        lastForgeTime = Time.time;
+        if (Time.unscaledTime - lastForgeTime < 0.05f) return; // Prevent double trigger
+        lastForgeTime = Time.unscaledTime;
         
         CraftingManager.Instance?.TryCraftKatana();
     }
 
     public void OnClickForge10Button()
     {
-        if (Time.time - lastForgeTime < 0.08f) return;
-        lastForgeTime = Time.time;
+        if (Time.unscaledTime - lastForge10Time < 0.08f) return;
+        lastForge10Time = Time.unscaledTime;
 
         CraftingManager.Instance?.TryCraftMultiple(10);
     }
