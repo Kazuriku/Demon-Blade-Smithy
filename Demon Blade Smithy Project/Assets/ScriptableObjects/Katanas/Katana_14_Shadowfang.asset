@@ -16,6 +16,6 @@ MonoBehaviour:
   rarity: 3
   unlockChapter: 3
   minFurnaceLevel: 19
-  baseAttack: 6200
+  baseAttack: 2600
   attackSpeedModifier: 1.38
   icon: {fileID: 21300000, guid: 19a638f6e0f9116498a45c456174f701, type: 3}

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Stage50_Boss
   m_EditorClassIdentifier: Assembly-CSharp::MonsterData
   monsterName: "\uD751\uCCA0\uC758 \uB300\uC694\uAD34 \uCFE0\uB85C\uAC00\uB124"
-  maxHP: 450000000
+  maxHP: 250000000
   attackPower: 140000
   attackSpeed: 0
   dropGold: 4537786

@@ -28,14 +28,27 @@ public class EndingUIManager : MonoBehaviour
     private void Start()
     {
         if (endingCanvas != null) endingCanvas.SetActive(false);
+        WireReturnButton();
+    }
 
+    private void WireReturnButton()
+    {
+        if (returnToTitleBtn == null && endingCanvas != null)
+        {
+            Transform btnTrans = endingCanvas.transform.Find("ReturnTitleBtn");
+            if (btnTrans != null) returnToTitleBtn = btnTrans.GetComponent<Button>();
+        }
         if (returnToTitleBtn != null)
         {
-            returnToTitleBtn.gameObject.SetActive(false);
-            returnToTitleBtn.onClick.RemoveAllListeners();
+            returnToTitleBtn.onClick = new Button.ButtonClickedEvent();
             returnToTitleBtn.onClick.AddListener(ReturnToTitle);
+            returnToTitleBtn.transform.SetAsLastSibling();
             TextMeshProUGUI btnTxt = returnToTitleBtn.GetComponentInChildren<TextMeshProUGUI>(true);
-            if (btnTxt != null) btnTxt.text = "타이틀로 돌아가기";
+            if (btnTxt != null)
+            {
+                btnTxt.text = "타이틀로 돌아가기";
+                btnTxt.raycastTarget = false;
+            }
         }
     }
 
@@ -50,6 +63,7 @@ public class EndingUIManager : MonoBehaviour
         {
             endingCanvas.SetActive(true);
             isScrolling = true;
+            WireReturnButton();
             if (returnToTitleBtn != null) returnToTitleBtn.gameObject.SetActive(false);
 
             if (creditsTransform != null)
@@ -62,6 +76,7 @@ public class EndingUIManager : MonoBehaviour
                 }
                 LayoutRebuilder.ForceRebuildLayoutImmediate(creditsTransform);
                 TextMeshProUGUI tmp = creditsTransform.GetComponentInChildren<TextMeshProUGUI>(true);
+                if (tmp != null) tmp.raycastTarget = false;
                 float contentHeight = tmp != null ? Mathf.Max(creditsTransform.rect.height, tmp.preferredHeight) : 1600f;
                 creditsTransform.anchoredPosition = new Vector2(0, -900f);
                 targetEndY = Mathf.Max(1500f, contentHeight + 350f);
@@ -93,18 +108,47 @@ public class EndingUIManager : MonoBehaviour
             if (creditsTransform.anchoredPosition.y >= targetEndY)
             {
                 isScrolling = false;
-                if (returnToTitleBtn != null) returnToTitleBtn.gameObject.SetActive(true);
+                if (returnToTitleBtn != null)
+                {
+                    returnToTitleBtn.gameObject.SetActive(true);
+                    returnToTitleBtn.interactable = true;
+                    returnToTitleBtn.transform.SetAsLastSibling();
+                }
             }
         }
     }
 
-    private void ReturnToTitle()
+    public void ReturnToTitle()
     {
         if (SoundManager.Instance != null) SoundManager.Instance.PlayUIClick();
-        // Optional: clear save data if you want a true roguelike/package experience
-        // DataManager.Instance.CreateNewData();
-        
-        // Go back to Title Canvas
-        UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name);
+
+        if (DataManager.Instance != null && DataManager.Instance.CurrentData != null)
+        {
+            DataManager.Instance.SaveGame();
+        }
+
+        isScrolling = false;
+        Time.timeScale = 1f;
+
+        if (endingCanvas != null)
+        {
+            endingCanvas.SetActive(false);
+        }
+
+        if (CombatManager.Instance != null)
+        {
+            CombatManager.Instance.StopCombat();
+        }
+
+        if (TitleUIManager.Instance != null)
+        {
+            TitleUIManager.Instance.ReturnToTitle();
+        }
+        else
+        {
+            TitleUIManager tMgr = Object.FindFirstObjectByType<TitleUIManager>(FindObjectsInactive.Include);
+            if (tMgr != null) tMgr.ReturnToTitle();
+            else UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name);
+        }
     }
 }

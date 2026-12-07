@@ -301,7 +301,7 @@ public class StageBuilderEditor : Editor
 
             // Create Boss Monster for stage (Stage 50 Final Boss Kurogane has dedicated climactic scaling)
             int bossFrags = 10 + ((i / 2) * 5);
-            int bossHp = stageNum == 50 ? 450000000 : Mathf.RoundToInt(720f * Mathf.Pow(1.26f, i));
+            int bossHp = stageNum == 50 ? 250000000 : Mathf.RoundToInt(720f * Mathf.Pow(1.26f, i));
             int bossAtk = stageNum == 50 ? 140000 : Mathf.RoundToInt(12f * Mathf.Pow(1.20f, i));
             MonsterData bossMob = CreateMonster($"Stage{stageNum}_Boss", bossName, 
                 bossHp,
